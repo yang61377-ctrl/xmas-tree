@@ -424,14 +424,14 @@
     }
 
     /* 顶部柔光，代替原来的五角星 */
-    var ga = 0.30 * Math.min(1, ease * 1.6) + 0.10 * Math.sin(t * 1.4) * Math.min(1, ease * 1.6);
+    var ga = 0.20 * Math.min(1, ease * 1.6) + 0.07 * Math.sin(t * 1.4) * Math.min(1, ease * 1.6);
     if (ga > 0.01) {
-      var gg = ctx.createRadialGradient(CX, apexY, 0, CX, apexY, W * 0.085);
+      var gg = ctx.createRadialGradient(CX, apexY, 0, CX, apexY, W * 0.05);
       gg.addColorStop(0, pal.glow + Math.max(0, ga) + ')');
       gg.addColorStop(1, pal.glow + '0)');
       ctx.fillStyle = gg;
       ctx.beginPath();
-      ctx.arc(CX, apexY, W * 0.085, 0, TAU);
+      ctx.arc(CX, apexY, W * 0.05, 0, TAU);
       ctx.fill();
     }
   }
