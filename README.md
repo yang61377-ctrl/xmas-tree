@@ -4,8 +4,9 @@
 
 | 版本 | 风格 | 在线预览 |
 |---|---|---|
-| 经典版 | 深绿金粒子树 + 彩灯 + 飘雪 | https://yang61377-ctrl.github.io/xmas-tree/ |
-| 冰湖版 | 雪白粒子树 + 光环 + 雪花 + 冰湖倒影 + 开场落星 | https://yang61377-ctrl.github.io/xmas-tree/white/ |
+| 经典版 | 深绿金粒子树 + 彩灯 + 飘雪（Canvas 2D） | https://yang61377-ctrl.github.io/xmas-tree/ |
+| 冰湖版 | 雪白粒子树 + 光环 + 雪花 + 冰湖倒影 + 开场落星（Canvas 2D） | https://yang61377-ctrl.github.io/xmas-tree/white/ |
+| 3D 版 | Three.js 真 3D 粒子，可拖拽旋转，带景深与倒影 | https://yang61377-ctrl.github.io/xmas-tree/three/ |
 
 ![冰湖版预览](docs/preview.png)
 
